@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Debasish Hazarika</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bg: {
+              DEFAULT: '#0b0f1a',
+              soft: '#0e1422',
+            },
+            brand: {
+              DEFAULT: '#60a5fa',
+              soft: '#93c5fd'
+            }
+          },
+          boxShadow: {
+            soft: '0 10px 30px rgba(0,0,0,0.35)'
+          },
+          fontFamily: {
+            sans: ["Inter", "ui-sans-serif", "system-ui", "-apple-system", "Segoe UI", "Roboto", "Helvetica Neue", "Arial", "Noto Sans", "sans-serif"]
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .noise { position: fixed; inset: 0; pointer-events: none; opacity: .08; background-image: url('data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><filter id=\'n\'><feTurbulence baseFrequency=\'0.9\' numOctaves=\'3\' stitchTiles=\'stitch\'/></filter><rect width=\'100%\' height=\'100%\' filter=\'url(%23n)\' opacity=\'0.15\'/></svg>'); }
+    .glass { background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02)); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.08); }
+    .tag { border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.04); }
+  </style>
+</head>
+<body class="bg-bg text-white font-sans">
+
+  <!-- Nav -->
+  <header class="sticky top-0 z-50">
+    <nav class="glass mx-auto max-w-7xl mt-4 rounded-2xl shadow-soft flex items-center justify-between px-4 sm:px-6 py-3">
+      <a href="#home" class="flex items-center gap-2">
+        <div class="h-8 w-8 rounded-xl bg-brand/20 border border-brand/30 grid place-items-center">
+          <span class="text-brand font-bold">D</span>
+        </div>
+        <span class="font-semibold tracking-wide">Debasish's Portfolio</span>
+      </a>
+      <ul class="hidden md:flex items-center gap-6 text-sm">
+        <li><a href="#home" class="pill-tab px-4 py-2 rounded-full font-semibold text-white hover:bg-white/20 hover:scale-105">Home</a></li>
+        <li><a href="#about" class="pill-tab px-4 py-2 rounded-full font-semibold text-white hover:bg-white/20 hover:scale-105">About</a></li>
+        <li><a href="#skills" class="pill-tab px-4 py-2 rounded-full font-semibold text-white hover:bg-white/20 hover:scale-105">Skills</a></li>
+        <li><a href="#projects" class="pill-tab px-4 py-2 rounded-full font-semibold text-white hover:bg-white/20 hover:scale-105">Projects</a></li>
+        <li><a href="#contact" class="pill-tab px-4 py-2 rounded-full font-semibold text-white hover:bg-white/20 hover:scale-105">Contact</a></li>
+      </ul>
+      <a href="#contact" class="hidden sm:inline-flex items-center gap-2 rounded-xl bg-brand/20 border border-brand/30 px-4 py-2 text-sm hover:bg-brand/30 transition">Let’s talk →</a>
+    </nav>
+  </header>
+
+  <!-- Main -->
+  <section id="home" class="relative overflow-hidden">
+    <div class="absolute -top-24 -left-24 h-72 w-72 rounded-full blur-3xl bg-brand/20"></div>
+    <div class="absolute -bottom-24 -right-24 h-72 w-72 rounded-full blur-3xl bg-brand/10"></div>
+
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 pt-16 pb-10">
+      <div class="grid md:grid-cols-12 items-center gap-10">
+        <div class="md:col-span-7">
+          <p class="tag inline-block rounded-full px-3 py-1 text-xs uppercase tracking-wider text-white/70">Available for freelance & full-time</p>
+          <h1 class="mt-4 text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.05]">
+            Building delightful products from <span class="text-brand">concept</span> to <span class="text-brand">creation</span>.
+          </h1>
+          <p class="mt-5 text-white/70 max-w-2xl">Developer specializing in React, Next.js, Node.js, and JavaScript. I design, build and ship scalable web apps with a focus on performance and responsiveness.</p>
+          <div class="mt-8 flex flex-wrap items-center gap-3">
+            <a href="#projects" class="rounded-xl bg-white text-bg font-medium px-5 py-3 hover:opacity-90 transition">See case studies</a>
+            <a href="#contact" class="rounded-xl border border-white/15 px-5 py-3 hover:bg-white/5 transition">Book a call</a>
+          </div>
+        </div>
+        <div class="md:col-span-5">
+          <div class="glass rounded-3xl p-6 shadow-soft">
+            <div class="aspect-[4/5] rounded-2xl bg-gradient-to-br from-brand/30 to-transparent grid place-items-center text-white/60 text-sm border border-white/10">
+              <span><img src="./images/3.jpg" alt=""></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Section 2 -->
+  <section id="hero" class="h-screen flex flex-col justify-center items-center text-center px-6 bg-bg">
+    <h2 class="text-4xl md:text-6xl font-bold">Hi, I'm <span class="text-indigo-400">Debasish Hazarika</span></h2>
+    <p class="mt-4 text-lg text-gray-300 max-w-xl">
+      A passionate Web Developer creating modern, responsive, and user-friendly web experiences.
+    </p>
+    <a href="#projects" class="mt-6 px-6 py-3 bg-indigo-500 hover:bg-indigo-600 rounded-lg text-white font-medium">
+      View My Work
+    </a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 bg-bg text-white">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold mb-6">About Me</h3>
+      <p class="text-gray-300 leading-relaxed">
+        I’m a web developer with a strong focus on front-end technologies like HTML, CSS, and JavaScript,
+        as well as frameworks like React. I enjoy turning complex problems into simple, beautiful, and
+        intuitive designs.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-20 bg-bg text-white">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold mb-10">My Skills</h3>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        <!-- Skill items -->
+        <div class="w-full rounded-xl bg-white/5 border border-white/10 p-4 bg-bg-soft rounded-lg shadow hover:shadow-lg transition flex flex-col items-center hover:bg-green-700 hover:bg-white/20 pill-tab hover:scale-105 hover:shadow-lg z-50">
+          <img src="./images/html5.png" alt="HTML5" class="w-10 h-10 mb-2">
+          <span class="text-white">HTML 5</span>
+        </div>
+        <div class="w-full rounded-xl bg-white/5 border border-white/10 p-4 bg-bg-soft rounded-lg shadow hover:shadow-lg transition flex flex-col items-center hover:bg-green-700 hover:bg-white/20 pill-tab hover:scale-105 hover:shadow-lg z-50">
+          <img src="./images/css3.png" alt="CSS3" class="w-10 h-10 mb-2">
+          <span class="text-white">CSS 3</span>
+        </div>
+        <div class="w-full rounded-xl bg-white/5 border border-white/10 p-4 bg-bg-soft rounded-lg shadow hover:shadow-lg transition flex flex-col items-center hover:bg-green-700 hover:bg-white/20 pill-tab hover:scale-105 hover:shadow-lg z-50">
+          <img src="./images/javascript1.png" alt="JavaScript" class="w-10 h-10 mb-2">
+          <span class="text-white">JavaScript</span>
+        </div>
+        <div class="w-full rounded-xl bg-white/5 border border-white/10 p-4 bg-bg-soft rounded-lg shadow hover:shadow-lg transition flex flex-col items-center hover:bg-green-700 hover:bg-white/20 pill-tab hover:scale-105 hover:shadow-lg z-50">
+          <img src="./images/react1.png" alt="React" class="w-10 h-10 mb-2">
+          <span class="text-white">React</span>
+        </div>
+        <div class="w-full rounded-xl bg-white/5 border border-white/10 p-4 bg-bg-soft rounded-lg shadow hover:shadow-lg transition flex flex-col items-center hover:bg-green-700 hover:bg-white/20 pill-tab hover:scale-105 hover:shadow-lg z-50">
+          <img src="./images/node.png" alt="Node.js" class="w-10 h-10 mb-2">
+          <span class="text-white">Node.js</span>
+        </div>
+        <div class="w-full rounded-xl bg-white/5 border border-white/10 p-4 bg-bg-soft rounded-lg shadow hover:shadow-lg transition flex flex-col items-center hover:bg-green-700 hover:bg-white/20 pill-tab hover:scale-105 hover:shadow-lg z-50">
+          <img src="./images/tcs.png" alt="Tailwindcss" class="w-10 h-10 mb-2">
+          <span class="text-white">Tailwindcss</span>
+        </div>
+        <div class="w-full rounded-xl bg-white/5 border border-white/10 p-4 bg-bg-soft rounded-lg shadow hover:shadow-lg transition flex flex-col items-center hover:bg-green-700 hover:bg-white/20 pill-tab hover:scale-105 hover:shadow-lg z-50">
+          <img src="./images/ex1.png" alt="Express.js" class="w-10 h-10 mb-2">
+          <span class="text-white">Express.js</span>
+        </div>
+        <div class="w-full rounded-xl bg-white/5 border border-white/10 p-4 bg-bg-soft rounded-lg shadow hover:shadow-lg transition flex flex-col items-center hover:bg-green-700 hover:bg-white/20 pill-tab hover:scale-105 hover:shadow-lg z-50">
+          <img src="./images/db.png" alt="MongoDB" class="w-10 h-10 mb-2">
+          <span class="text-white">MongoDB</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="w-full py-20 bg-bg text-white">
+    <h3 class="text-3xl font-bold text-center mb-12">Projects</h3>
+    <div class="max-w-6xl mx-auto px-6 ">
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Project 1 -->
+        <div class="w-full rounded-xl hover:bg-white/20 pill-tab bg-white/5 border border-white/10 px-4 py-3 outline-none bg-bg-soft rounded-lg overflow-hidden hover:scale-105 hover:shadow-lg transition">
+          <img src="./images/shopping.png" alt="Project 1" class="px-4 py-6">
+          <div class="p-4">
+            <h4 class="text-xl font-semibold mb-2">Myntra Clone</h4>
+            <p class="text-gray-400 mb-4">A responsive Myntra clone created using HTML, CSS, and JavaScript.</p>
+            <!-- <a href="#" class="text-indigo-400 hover:underline">View Project</a> -->
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="w-full rounded-xl hover:bg-white/20 pill-tab bg-white/5 border border-white/10 px-4 py-3 outline-none bg-bg-soft rounded-lg overflow-hidden hover:scale-105 hover:shadow-lg transition">
+          <img src="./images/guide.png" alt="Project 2" class="px-4 py-6">
+          <div class="p-4">
+            <h4 class="text-xl font-semibold mb-2">Simple Navigation Website</h4>
+            <p class="text-gray-400 mb-4">A responsive navigation website built using technologies - Node.js, Express.js, and Socket.io.</p>
+            <!-- <a href="#" class="text-indigo-400 hover:underline">View Project</a> -->
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="w-full rounded-xl hover:bg-white/20 pill-tab bg-white/5 border border-white/10 px-4 py-3 outline-none bg-bg-soft rounded-lg overflow-hidden hover:scale-105 hover:shadow-lg transition">
+          <img src="./images/card1.png" alt="Project 3" class="px-4 py-6">
+          <div class="p-4">
+            <h4 class="text-xl font-semibold mb-2">College ID Card Website</h4>
+            <p class="text-gray-400 mb-4">Group project .</p>
+            <!-- <a href="#" class="text-indigo-400 hover:underline">View Project</a> -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-bg text-white">
+    <h1 class="w-full justify-center items-center flex gap-6 text-2xl font-bold py-4">Connect with me</h1>
+    <div class="w-full justify-center items-center flex gap-6 py-4">
+      <a class="hover:scale-125 hover:bg-indigo-200 rounded-lg hover:bg-opacity-30" href="https://www.linkedin.com/in/debasish-hazarika-49ab76269/" target="_blank" title="LinkedIn"><img src="./images/linkedin.png" alt=""></a>
+      <a class="hover:scale-125 hover:bg-indigo-200 rounded-lg hover:bg-opacity-30" href="https://github.com/debasish-max" target="_blank" title="GitHub"><img src="./images/github.png" alt="github"></a>
+      <a class="hover:scale-125 hover:bg-indigo-200 rounded-lg hover:bg-opacity-30" href="https://www.instagram.com/debasish__hazarika___/" target="_blank" title="Instagram"><img src="./images/instagram.png" alt="instagram"></a>
+      <a class="hover:scale-125 hover:bg-indigo-200 rounded-lg hover:bg-opacity-30" href="https://x.com/X_Thunder67" title="Twitter"><img src="./images/twitter.png" alt=""></a>
+    </div>
+    <div class="mx-auto max-w-3xl px-4 sm:px-6">
+      <div class="glass rounded-3xl p-8 border border-white/10">
+        <h2 class="text-3xl font-bold">Let’s work together</h2>
+        <p class="mt-2 text-white/70">Tell me about your project. I’ll get back within 24 hours.</p>
+          <form action="https://formspree.io/f/mqaloqjr" method="POST" class="mt-6 grid gap-4">
+            <div class="grid grid-cols-2 gap-4">
+              <input type="text" name="name" placeholder="Your name" required
+                class="w-full rounded-xl bg-white/5 border border-white/10 px-4 py-3 outline-none">
+              <input type="email" name="email" placeholder="Email" required
+                class="w-full rounded-xl bg-white/5 border border-white/10 px-4 py-3 outline-none">
+            </div>
+            <input type="text" name="company" placeholder="Company / Website (optional)"
+              class="w-full rounded-xl bg-white/5 border border-white/10 px-4 py-3 outline-none">
+            <textarea name="message" rows="4" placeholder="Project details" required
+              class="w-full rounded-xl bg-white/5 border border-white/10 px-4 py-3 outline-none"></textarea>
+            <button type="submit"
+              class="rounded-xl bg-white text-bg font-medium px-5 py-3 hover:opacity-90 transition w-fit">Send message
+            </button>
+          </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-6 text-center bg-bg border-t border-gray-800">
+    <div class="text-gray-500">© Debasish's Portfolio 2025. All rights reserved.</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>
